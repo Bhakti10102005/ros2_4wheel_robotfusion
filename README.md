@@ -6,7 +6,7 @@ A 4-wheel robot designed in Autodesk Fusion, exported to URDF, and simulated in 
 
 ## Learning resource
 
-Lectures 15 to 21 of this ROS2 course cover Fusion and URDF:
+Lectures 28 to 33 of this ROS2 course cover Fusion and URDF:
 https://www.youtube.com/redirect?event=video_description&redir_token=QVBBeU1haVkwbF9OOUVsNzFiVWRVaFNqcEh6NHxBTnNnTVlRaFVfWXA3azlFTC1xTkt5VzFBbGdpVlNFQTladU9ZUVJrV1pBQU5XdHdJanFvR0lOMy1ZbjZVLUJabDZ4R3ZSLXprcng4ZWR5Rk1lZ1RqREJTcGZnUUVOWTNPWlgy&q=https%3A%2F%2Frobotry.in%2Fcourse%2Frobotics-and-ros2-easy-guide-free%2F&v=bfDPdywp1mA
 
 Thanks to Aryan Jagustee for the course.
