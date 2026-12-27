@@ -57,3 +57,5 @@ ros2 launch robot_description gazebo.launch.py
 3. In a second terminal, run `source /opt/ros/humble/setup.bash`, then `rviz2`.
 4. Set **Fixed Frame** to `base_link`.
 5. Add the `/scan` LaserScan topic and set **Reliability Policy** to **Best Effort**.
+6. <img width="887" height="532" alt="Screenshot 2026-12-27 132425" src="https://github.com/user-attachments/assets/662e33da-1dd0-4725-bbab-f74e98a32af4" />
+
