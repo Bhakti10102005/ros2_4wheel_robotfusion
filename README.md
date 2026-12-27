@@ -16,7 +16,7 @@ Thanks to Aryan Jagustee for the course.
 | Folder | Contents |
 |---|---|
 | `robot_description` | URDF, meshes, launch and config files |
-| `fusion` | Fusion drawing and demo video |
+| `4wheel_robot.f3d` | Fusion drawing |
 
 The `robot_description` package is created automatically when the model is exported as URDF. The LiDAR sensor was then added in `urdf/robot.gazebo`.
 
@@ -34,7 +34,7 @@ sudo apt install ros-humble-gazebo-ros-pkgs ros-humble-xacro ros-humble-joint-st
 ```bash
 mkdir -p ~/my_robot/src
 cd ~/my_robot/src
-git clone PASTE_YOUR_REPOSITORY_URL
+git clone https://github.com/Bhakti10102005/ros2_4wheel_robotfusion/tree/75ced0c2cf2a340b6bf0769d9c962a9aac5ea87c
 cd ~/my_robot
 colcon build
 source install/setup.bash
